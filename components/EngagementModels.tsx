@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion, TargetAndTransition } from "framer-motion";
 
 const plans = [
   {
@@ -101,8 +101,8 @@ type Plan = {
 
 type PlanCardProps = {
   plan: Plan;
-  initial: object;
-  whileInView: object;
+  initial: TargetAndTransition;
+  whileInView: TargetAndTransition;
   center?: boolean;
 };
 
